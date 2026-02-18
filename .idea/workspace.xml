@@ -2,23 +2,19 @@
 <project version="4">
   <component name="ChangeListManager">
     <list default="true" id="d24f68bc-b8aa-41c2-91b4-f143bf283d9f" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/Savanahstore/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Savanahstore/asgi.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Savanahstore/settings.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Savanahstore/urls.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Savanahstore/wsgi.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/StoreAp/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/StoreAp/admin.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/StoreAp/apps.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/StoreAp/migrations/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/StoreAp/models.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/StoreAp/tests.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/StoreAp/urls.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/StoreAp/views.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/db.sqlite3" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/manage.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/templetes/gallery.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/templetes/index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/static/assets/QLS.jpeg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/static/assets/QLS1.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/static/assets/Untitle.jpeg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/static/assets/Untitled.jpeg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/static/assets/image.jpeg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/static/assets/images.jpeg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/static/assets/whiteesca.webp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/static/assets/whitesidev.jpeg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Savanahstore/settings.py" beforeDir="false" afterPath="$PROJECT_DIR$/Savanahstore/settings.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/StoreAp/urls.py" beforeDir="false" afterPath="$PROJECT_DIR$/StoreAp/urls.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/templetes/gallery.html" beforeDir="false" afterPath="$PROJECT_DIR$/templetes/gallery.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/templetes/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/templetes/index.html" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -35,9 +31,21 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 1
-}]]></component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;kimkhristiana-bit&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/ookech/django.git&quot;,
+    &quot;accountId&quot;: &quot;28c0108b-3c5a-4b44-946f-fd725930f290&quot;
+  }
+}</component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 1
+}</component>
   <component name="ProjectId" id="39jxVoOdVrQtfSjDy9477qRP6NO" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
@@ -49,12 +57,14 @@
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
     "git-widget-placeholder": "master",
-    "last_opened_file_path": "/home/emobilis/Desktop/Savanahstore/StoreAp"
+    "last_opened_file_path": "/home/emobilis/Desktop/Savanahstore/static/assets"
   }
 }]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/static/assets" />
       <recent name="$PROJECT_DIR$/StoreAp" />
     </key>
   </component>

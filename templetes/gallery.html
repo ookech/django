@@ -6,11 +6,21 @@
           content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
     <title>Gallerypage</title>
+        {%load static %}
+        <link rel="stylesheet" href="{% static 'css/gallery.css' %}">
+
 </head>
 <body>
 <h1>Our Products</h1>
-<p><span>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Dolorum illum incidunt nesciunt nostrum quia reprehenderit, rerum sed soluta vitae voluptatem! At consectetur dignissimos fugit illum iste modi officiis quos similique!</span><span>Accusantium amet aspernatur beatae doloremque dolores ea earum eius esse eum fugiat odit possimus saepe, sapiente, soluta tempora unde, vel? Aliquam cum dolore eaque enim ex inventore ipsa quos saepe.</span><span>Ab alias asperiores, autem beatae cupiditate deserunt fugit inventore nemo nesciunt praesentium sit, totam vel voluptatem? Alias aliquid asperiores aspernatur beatae doloribus exercitationem illo nihil provident reiciendis sed, similique, tempore!</span></p>
 
+<a href="{% url 'index' %}">home</a>
+<p><span>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Dolorum illum incidunt nesciunt nostrum quia reprehenderit, rerum sed soluta vitae voluptatem! At consectetur dignissimos fugit illum iste modi officiis quos similique!</span><span>Accusantium amet aspernatur beatae doloremque dolores ea earum eius esse eum fugiat odit possimus saepe, sapiente, soluta tempora unde, vel? Aliquam cum dolore eaque enim ex inventore ipsa quos saepe.</span><span>Ab alias asperiores, autem beatae cupiditate deserunt fugit inventore nemo nesciunt praesentium sit, totam vel voluptatem? Alias aliquid asperiores aspernatur beatae doloribus exercitationem illo nihil provident reiciendis sed, similique, tempore!</span></p>
+<img src="{% static 'assets/QLS.jpeg'  %}" alt="">
+<img src="{% static 'assets/Untitle.jpeg'  %}" alt="">
+<img src="{% static 'assets/images.jpeg'  %}" alt="">
+<img src="{% static 'assets/image.jpeg'  %}" alt="">
+<img src="{% static 'assets/QLS1.jpeg'  %}" alt="">
+<img src="{% static 'assets/Untitled.jpeg'  %}" alt="">
 
 
 </body>
